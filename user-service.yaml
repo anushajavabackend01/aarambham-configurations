@@ -6,5 +6,5 @@ spring:
     name: user-service
 
 aarambham:
-  message: Welcome to Aarambham User Service
+  message: Welcome to Aarambham User Service - Version 2
   environment: development
